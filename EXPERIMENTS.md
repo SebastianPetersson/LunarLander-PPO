@@ -21,11 +21,11 @@ I chose the configuration using development comparisons. I then ranked training 
 
 ## Run the submitted model
 
-Place the separately supplied **`LunarLander-PPO.pt`** in the project root. From the project root, run the following in PowerShell with uv and Python 3.11. The verification command checks the file hash, replays all 200 selected-policy episodes and compares the results with the stored rows. It leaves the original files unchanged.
+Place the separately supplied **`Final_PPO_Model.pt`** in the project root. From the project root, run the following in PowerShell with uv and Python 3.11. The verification command checks the file hash, replays all 200 selected-policy episodes and compares the results with the stored rows. It leaves the original files unchanged.
 
 ```powershell
 uv sync --locked --python 3.11
-& '.\.venv\Scripts\python.exe' -X utf8 mixed_report.py verify .\LunarLander-PPO.pt
+& '.\.venv\Scripts\python.exe' -X utf8 mixed_report.py verify .\Final_PPO_Model.pt
 ```
 
 The file contains PyTorch weights, configuration and input/output dimensions. To use it in another evaluation loop, load the checkpoint with the project's [PPO agent](src/lunar_rl/agents/ppo.py). This policy uses the eight standard observations and four discrete actions, without observation history or recurrent state.
@@ -34,7 +34,7 @@ The file contains PyTorch weights, configuration and input/output dimensions. To
 from lunar_rl.agents import load_agent
 from lunar_rl.envs import make_env
 
-agent = load_agent("ppo", "LunarLander-PPO.pt")
+agent = load_agent("ppo", "Final_PPO_Model.pt")
 env = make_env(enable_wind=True, wind_power=10.0, turbulence_power=1.0)
 obs, _ = env.reset(seed=80000)
 total = 0.0

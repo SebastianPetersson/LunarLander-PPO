@@ -99,11 +99,11 @@ The biggest issue I'd look at next is timeouts. In moderate wind, 8 of the 16 ru
 
 ## Run my model
 
-Put `LunarLander-PPO.pt` in the same folder as this README. The model file comes separately. With uv installed, run these commands in PowerShell to replay all 200 tests and check the scores.
+Put `Final_PPO_Model.pt` in the same folder as this README. The model file comes separately. With uv installed, run these commands in PowerShell to replay all 200 tests and check the scores.
 
 ```powershell
 uv sync --locked --python 3.11
-& '.\.venv\Scripts\python.exe' -X utf8 mixed_report.py verify .\LunarLander-PPO.pt
+& '.\.venv\Scripts\python.exe' -X utf8 mixed_report.py verify .\Final_PPO_Model.pt
 ```
 
 ## Credits and AI use

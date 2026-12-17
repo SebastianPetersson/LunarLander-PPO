@@ -1,6 +1,6 @@
 """Record one deterministic PPO episode as a GIF.
 
-    python -m lunar_rl.record --agent ppo --model LunarLander-PPO.pt --seed 80000 --out calm.gif
+    python -m lunar_rl.record --agent ppo --model Final_PPO_Model.pt --seed 80000 --out calm.gif
 """
 
 from __future__ import annotations
