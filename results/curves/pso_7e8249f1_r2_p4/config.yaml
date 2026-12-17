@@ -1,0 +1,43 @@
+name: pso_7e8249f1_r2_p4
+algo: ppo
+seeds:
+- 0
+- 16
+- 32
+env:
+  enable_wind: true
+  wind_power: 10.0
+  turbulence_power: 1.0
+train:
+  total_timesteps: 1024
+  n_envs: 4
+  device: cpu
+  torch_threads: 1
+  mixed_wind: false
+eval:
+  freq: 512
+  n_episodes: 2
+  seed_start: 1000
+  conditions:
+    calm:
+      enable_wind: false
+    moderate:
+      enable_wind: true
+      wind_power: 10.0
+      turbulence_power: 1.0
+ppo:
+  hidden_sizes:
+  - 64
+  - 64
+  learning_rate: 0.0010295703418310414
+  n_steps: 128
+  batch_size: 64
+  n_epochs: 4
+  gamma: 0.999
+  gae_lambda: 0.98
+  clip_range: 0.2
+  ent_coef: 0.009170809984207154
+  vf_coef: 0.5
+  max_grad_norm: 0.5
+  normalize_advantage: true
+  adam_eps: 1.0e-05

@@ -1,0 +1,16 @@
+{
+  "original": {
+    "run": "full_ppo_mixed",
+    "seed": 16,
+    "validation": 244.98,
+    "step": 1015808,
+    "sha256": "a0b9678306b897bf967b455fa0125bb90653ee037c1b0deaacc3a9abd324cd1f"
+  },
+  "curriculum70": {
+    "run": "test_ppo_mixed_curriculum_70",
+    "seed": 0,
+    "validation": 267.372,
+    "step": 1867776,
+    "sha256": "1b48d9abc52ea57c4eb63a489b651400b2b55371cc19899f6dae24b1cd1b7e38"
+  }
+}

@@ -1,0 +1,4 @@
+timesteps,calm_mean_return,calm_std_return,calm_success_rate,calm_mean_length,calm_truncated_rate,moderate_mean_return,moderate_std_return,moderate_success_rate,moderate_mean_length,moderate_truncated_rate,mean_return,wall_time_s
+0,-590.261,163.036,0.000,99.000,0.000,-983.952,142.459,0.000,139.500,0.000,-983.952,0.194
+512,-261.006,130.580,0.000,75.000,0.000,-205.951,103.643,0.000,75.000,0.000,-261.006,0.642
+1024,-139.052,8.423,0.000,75.000,0.000,-143.217,7.048,0.000,74.500,0.000,-143.217,1.090

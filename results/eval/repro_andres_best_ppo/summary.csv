@@ -1,0 +1,3 @@
+agent,train_seed,condition,n_episodes,n_seeds,mean_return,std_return,std_over,success_rate,mean_length,truncated_rate
+ppo,2,no_wind,100,1,268.927,21.453,episodes,1.000,268.170,0.000
+ppo,2,wind10_turb1,100,1,206.239,101.325,episodes,0.780,314.200,0.020

@@ -1,0 +1,3 @@
+run,seed,calm,calm_pct,calm_timeouts,moderate,moderate_pct,moderate_timeouts,lower,target
+full_ppo_mixed,16,242.2388470219546,96,4,219.16819916361794,82,6,219.16819916361794,False
+test_ppo_mixed_curriculum_70,0,270.7984340429623,99,0,241.67844521895427,84,8,241.67844521895427,False

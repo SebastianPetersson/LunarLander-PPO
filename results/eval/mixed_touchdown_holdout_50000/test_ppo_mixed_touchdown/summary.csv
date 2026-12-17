@@ -1,0 +1,9 @@
+agent,train_seed,condition,n_episodes,n_seeds,mean_return,std_return,std_over,success_rate,mean_length,truncated_rate
+ppo,0,no_wind,100,1,248.235,23.174,episodes,0.990,339.500,0.010
+ppo,0,wind10_turb1,100,1,216.894,73.212,episodes,0.850,388.440,0.050
+ppo,16,no_wind,100,1,255.237,23.135,episodes,0.990,306.450,0.010
+ppo,16,wind10_turb1,100,1,219.907,59.284,episodes,0.800,444.620,0.100
+ppo,32,no_wind,100,1,228.054,38.785,episodes,0.920,436.870,0.020
+ppo,32,wind10_turb1,100,1,214.528,68.454,episodes,0.790,437.370,0.030
+ppo,all,no_wind,300,3,243.842,14.114,train_seeds,0.967,360.940,0.013
+ppo,all,wind10_turb1,300,3,217.110,2.696,train_seeds,0.813,423.477,0.060
